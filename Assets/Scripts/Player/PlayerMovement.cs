@@ -32,7 +32,7 @@ public class PlayerMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
-        rb.velocity = moveSpeed * moveVector;
+        rb.linearVelocity = moveSpeed * moveVector;
     }
 
 
